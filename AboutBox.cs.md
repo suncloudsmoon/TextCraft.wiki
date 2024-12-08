@@ -16,16 +16,6 @@ The `AboutBox.cs` file contains the definition of the `AboutBox` class, which is
   - **Parameters:** None
   - **Description:** Initializes the form and sets the text properties based on localized strings and assembly attributes.
 
-## Protected Members
-
-### Variables
-- **None**
-
-### Functions
-- **Dispose(bool disposing)**
-  - **Parameters:** `disposing` (bool)
-  - **Description:** Releases managed and unmanaged resources used by the form.
-
 ## Private Members
 
 ### Variables
