@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Forge.cs is a crucial component of the TextCraft project, integrating AI capabilities into Microsoft Word through an add-in. The Forge class manages various functionalities such as loading the add-in, initializing settings, handling user interactions, and interfacing with AI services for tasks like reviewing, proofreading, and rewriting text.
 
