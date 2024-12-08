@@ -25,17 +25,6 @@ public static async void Document_CommentsEventHandler(Word.Selection selection)
 ```
 
 
-Protected Members
------------------
-
-### Variables
-
-- None defined in this class.
-
-### Functions
-
-- None defined in this class.
-
 Private Members
 ---------------
 
